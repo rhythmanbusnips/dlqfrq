@@ -1,0 +1,4 @@
+[submodule ".submodules/cryptofont"]
+	path = .submodules/cryptofont
+	url = https://github.com/Cryptofonts/cryptofont.git
+	branch = master
